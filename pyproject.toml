@@ -1,0 +1,21 @@
+[project]
+name = "COMP_599_Trantor"
+version = "1"
+requires_python = ">=3.14.7"
+authors = [{name = "Vadim Zamaruyev", email = "vadim.zamaruyev@mail.mcgill.ca"}]
+description = "Final Project: PSO simulation of the Trantor system"
+readme = "README.md"
+dependencies = [
+    "numpy==2.5.5",
+    "matplotlib==3.11.2",
+    "networkx==3.7",
+    "scipy==1.18.1"
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
