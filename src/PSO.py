@@ -137,6 +137,9 @@ class PSO():
         title = self.metadata["title"]
 
         # Create the necessary folder
+        if not os.path.exists(f"./results"):
+            os.mkdir(f"./results")
+
         if not os.path.exists(f"./results/{year}"):
             os.mkdir(f"./results/{year}")
 

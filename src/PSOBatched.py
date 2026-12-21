@@ -69,6 +69,9 @@ class PSOBatched:
         title = self.simulations[0].metadata["title"]
 
         # Making the required directories.
+        if not os.path.exists(f"./results"):
+            os.mkdir(f"./results")
+
         if not os.path.exists(f"./results/{year}"):
             os.mkdir(f"./results/{year}")
 
