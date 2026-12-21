@@ -1,4 +1,4 @@
-For reference on the mathematical framework, consult the project report.\
-To install dependencies, create a virtual environment and run "pip install -e ." from the terminal when in the Project directory.\
-A tutorial on how to use the package is found in Project/examples/Sample20agents.py\
-Results used in the report are available upon request from the author.
+For reference on the mathematical framework, consult the project report in __Project/Report__. The directory also has the data used in the report.\
+To install dependencies, create a virtual environment and run _pip install -e ._ from the terminal when in the __Project__ directory.\
+A tutorial on how to use the package is found in __Project/examples/Sample20agents.py__\
+Further results used in the report are available upon request from the author.
