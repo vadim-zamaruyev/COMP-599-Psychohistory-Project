@@ -166,7 +166,7 @@ for label1, Ms_pos in title_parameter_d.items(): # For all matrices and position
         # The alpha_3 depends on the max_distance for realistic_alphas
         if label2 == "realistic_alphas":
 
-            alphas = (1, 1/dimension_axis, 1/max_dist, 1/2)
+            alphas = (1, 1/dimension_axis, 1/2, 1/max_dist)
 
         # Create a final title
         title = "_".join([label1, label2])

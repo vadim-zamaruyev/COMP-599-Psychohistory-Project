@@ -161,7 +161,7 @@ for label1, Ms_pos in title_parameter_d.items():
         
         if label2 == "realistic_alphas":
 
-            alphas = (1, 1/dimension_axis, 1/max_dist, 1/2)
+            alphas = (1, 1/dimension_axis, 1/2, 1/max_dist)
 
         title = "_".join([label1, label2])
 
